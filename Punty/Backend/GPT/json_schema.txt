@@ -1,0 +1,60 @@
+{
+  "name": "lecture_notes_markdown",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "description": "A 3-4 words short topic label summarizing the main content of the notes.",
+        "minLength": 3,
+        "maxLength": 40
+      },
+      "notes": {
+        "type": "string",
+        "description": "A flowing markdown string containing the reorganized, clarified lecture content, with paired anchored sections ([[aN]]...[[/aN]]) corresponding to marker segments. Must use markdown headings where useful, no excessive bullet points or repetition."
+      },
+      "markers": {
+        "type": "array",
+        "description": "List of marker segments, each referencing a corresponding anchor id. The time range covers exactly what is inside each paired anchor in notes. Never repeat text from anchors here.",
+        "items": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "description": "Anchor id matching what is used in notes, such as a1, a2, etc. Must be unique and referenced by anchor tags in notes.",
+              "pattern": "^a[1-9][0-9]*$"
+            },
+            "title": {
+              "type": "string",
+              "description": "A 1-2 words short (not a sentence) title for this segment, matching the main point it covers.",
+              "minLength": 1,
+              "maxLength": 30
+            },
+            "start": {
+              "type": "number",
+              "description": "Start time of this segment in seconds."
+            },
+            "end": {
+              "type": "number",
+              "description": "End time of this segment in seconds."
+            }
+          },
+          "required": [
+            "id",
+            "title",
+            "start",
+            "end"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    "required": [
+      "title",
+      "notes",
+      "markers"
+    ],
+    "additionalProperties": false
+  },
+  "strict": true
+}

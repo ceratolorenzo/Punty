@@ -1,0 +1,983 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B2129B702E60F44800A85923 /* SegmentedPicker in Frameworks */ = {isa = PBXBuildFile; productRef = B2129B6F2E60F44800A85923 /* SegmentedPicker */; };
+		B22A97F92DC3A0DC003C515F /* SwiftWhisper in Frameworks */ = {isa = PBXBuildFile; productRef = B22A97F82DC3A0DC003C515F /* SwiftWhisper */; };
+		B22A97FC2DC3A122003C515F /* AudioKit in Frameworks */ = {isa = PBXBuildFile; productRef = B22A97FB2DC3A122003C515F /* AudioKit */; };
+		B22A98212DC3C514003C515F /* MarkdownUI in Frameworks */ = {isa = PBXBuildFile; productRef = B22A98202DC3C514003C515F /* MarkdownUI */; };
+		B25D993C2E3B7DAE00154865 /* ConfidentialKit in Frameworks */ = {isa = PBXBuildFile; productRef = B25D993B2E3B7DAE00154865 /* ConfidentialKit */; };
+		B2809C652E4109290012BF81 /* WidgetKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B2809C642E4109290012BF81 /* WidgetKit.framework */; };
+		B2809C672E4109290012BF81 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B2809C662E4109290012BF81 /* SwiftUI.framework */; };
+		B2809C782E41092C0012BF81 /* RecordingStatusExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B2809C622E4109290012BF81 /* RecordingStatusExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B2A7A3C12E82C54C0010B566 /* RevenueCat in Frameworks */ = {isa = PBXBuildFile; productRef = B2A7A3C02E82C54C0010B566 /* RevenueCat */; };
+		B2A7A3C32E82C54C0010B566 /* RevenueCatUI in Frameworks */ = {isa = PBXBuildFile; productRef = B2A7A3C22E82C54C0010B566 /* RevenueCatUI */; };
+		B2A7A48D2E86F0CE0010B566 /* ConfettiSwiftUI in Frameworks */ = {isa = PBXBuildFile; productRef = B2A7A48C2E86F0CE0010B566 /* ConfettiSwiftUI */; };
+		B2AA7DD72E6C3FFE00C62736 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = B2AA7DD62E6C3FFE00C62736 /* GoogleSignIn */; };
+		B2AA7DD92E6C3FFE00C62736 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = B2AA7DD82E6C3FFE00C62736 /* GoogleSignInSwift */; };
+		B2AA7E442E6D752800C62736 /* StoreKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B2AA7E432E6D752800C62736 /* StoreKit.framework */; };
+		B2DC62072E54783700244E96 /* Sticker in Frameworks */ = {isa = PBXBuildFile; productRef = B2DC62062E54783700244E96 /* Sticker */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B22A977A2DC39A69003C515F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B22A97612DC39A67003C515F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B22A97682DC39A67003C515F;
+			remoteInfo = "Punty-v2";
+		};
+		B22A97842DC39A69003C515F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B22A97612DC39A67003C515F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B22A97682DC39A67003C515F;
+			remoteInfo = "Punty-v2";
+		};
+		B2809C762E41092C0012BF81 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B22A97612DC39A67003C515F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B2809C612E4109290012BF81;
+			remoteInfo = RecordingStatusExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B2809C7D2E41092C0012BF81 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				B2809C782E41092C0012BF81 /* RecordingStatusExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B22A97692DC39A67003C515F /* Punty.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Punty.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B22A97792DC39A69003C515F /* PuntyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PuntyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B22A97832DC39A69003C515F /* PuntyUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PuntyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2809C622E4109290012BF81 /* RecordingStatusExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = RecordingStatusExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B2809C642E4109290012BF81 /* WidgetKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WidgetKit.framework; path = System/Library/Frameworks/WidgetKit.framework; sourceTree = SDKROOT; };
+		B2809C662E4109290012BF81 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		B2AA7E432E6D752800C62736 /* StoreKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = StoreKit.framework; path = System/Library/Frameworks/StoreKit.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		B200112C2DC8DC630094B678 /* Exceptions for "Punty" folder in "Punty" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B22A97682DC39A67003C515F /* Punty */;
+		};
+		B21535042E438BCD00DCDEB4 /* Exceptions for "Punty" folder in "RecordingStatusExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Backend/NotificationManager/RecordingAttributes.swift,
+				Frontend/Theme/PatrickHand.ttf,
+			);
+			target = B2809C612E4109290012BF81 /* RecordingStatusExtension */;
+		};
+		B2809C7C2E41092C0012BF81 /* Exceptions for "RecordingStatus" folder in "RecordingStatusExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = B2809C612E4109290012BF81 /* RecordingStatusExtension */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B22A976B2DC39A67003C515F /* Punty */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B200112C2DC8DC630094B678 /* Exceptions for "Punty" folder in "Punty" target */,
+				B21535042E438BCD00DCDEB4 /* Exceptions for "Punty" folder in "RecordingStatusExtension" target */,
+			);
+			path = Punty;
+			sourceTree = "<group>";
+		};
+		B22A977C2DC39A69003C515F /* PuntyTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PuntyTests;
+			sourceTree = "<group>";
+		};
+		B22A97862DC39A69003C515F /* PuntyUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PuntyUITests;
+			sourceTree = "<group>";
+		};
+		B2809C682E4109290012BF81 /* RecordingStatus */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				B2809C7C2E41092C0012BF81 /* Exceptions for "RecordingStatus" folder in "RecordingStatusExtension" target */,
+			);
+			path = RecordingStatus;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B22A97662DC39A67003C515F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2DC62072E54783700244E96 /* Sticker in Frameworks */,
+				B22A98212DC3C514003C515F /* MarkdownUI in Frameworks */,
+				B2A7A3C12E82C54C0010B566 /* RevenueCat in Frameworks */,
+				B2A7A3C32E82C54C0010B566 /* RevenueCatUI in Frameworks */,
+				B22A97FC2DC3A122003C515F /* AudioKit in Frameworks */,
+				B22A97F92DC3A0DC003C515F /* SwiftWhisper in Frameworks */,
+				B2A7A48D2E86F0CE0010B566 /* ConfettiSwiftUI in Frameworks */,
+				B2AA7DD92E6C3FFE00C62736 /* GoogleSignInSwift in Frameworks */,
+				B25D993C2E3B7DAE00154865 /* ConfidentialKit in Frameworks */,
+				B2129B702E60F44800A85923 /* SegmentedPicker in Frameworks */,
+				B2AA7E442E6D752800C62736 /* StoreKit.framework in Frameworks */,
+				B2AA7DD72E6C3FFE00C62736 /* GoogleSignIn in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B22A97762DC39A69003C515F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B22A97802DC39A69003C515F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2809C5F2E4109290012BF81 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2809C672E4109290012BF81 /* SwiftUI.framework in Frameworks */,
+				B2809C652E4109290012BF81 /* WidgetKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B22A97602DC39A67003C515F = {
+			isa = PBXGroup;
+			children = (
+				B22A976B2DC39A67003C515F /* Punty */,
+				B22A977C2DC39A69003C515F /* PuntyTests */,
+				B22A97862DC39A69003C515F /* PuntyUITests */,
+				B2809C682E4109290012BF81 /* RecordingStatus */,
+				B2809C632E4109290012BF81 /* Frameworks */,
+				B22A976A2DC39A67003C515F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B22A976A2DC39A67003C515F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B22A97692DC39A67003C515F /* Punty.app */,
+				B22A97792DC39A69003C515F /* PuntyTests.xctest */,
+				B22A97832DC39A69003C515F /* PuntyUITests.xctest */,
+				B2809C622E4109290012BF81 /* RecordingStatusExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B2809C632E4109290012BF81 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B2AA7E432E6D752800C62736 /* StoreKit.framework */,
+				B2809C642E4109290012BF81 /* WidgetKit.framework */,
+				B2809C662E4109290012BF81 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B22A97682DC39A67003C515F /* Punty */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B22A978D2DC39A69003C515F /* Build configuration list for PBXNativeTarget "Punty" */;
+			buildPhases = (
+				B22A97652DC39A67003C515F /* Sources */,
+				B22A97662DC39A67003C515F /* Frameworks */,
+				B22A97672DC39A67003C515F /* Resources */,
+				B2809C7D2E41092C0012BF81 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B25D993F2E3B7E1300154865 /* PBXTargetDependency */,
+				B2809C772E41092C0012BF81 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B22A976B2DC39A67003C515F /* Punty */,
+			);
+			name = Punty;
+			packageProductDependencies = (
+				B22A97F82DC3A0DC003C515F /* SwiftWhisper */,
+				B22A97FB2DC3A122003C515F /* AudioKit */,
+				B22A98202DC3C514003C515F /* MarkdownUI */,
+				B25D993B2E3B7DAE00154865 /* ConfidentialKit */,
+				B2DC62062E54783700244E96 /* Sticker */,
+				B2129B6F2E60F44800A85923 /* SegmentedPicker */,
+				B2AA7DD62E6C3FFE00C62736 /* GoogleSignIn */,
+				B2AA7DD82E6C3FFE00C62736 /* GoogleSignInSwift */,
+				B2A7A3C02E82C54C0010B566 /* RevenueCat */,
+				B2A7A3C22E82C54C0010B566 /* RevenueCatUI */,
+				B2A7A48C2E86F0CE0010B566 /* ConfettiSwiftUI */,
+			);
+			productName = "Punty-v2";
+			productReference = B22A97692DC39A67003C515F /* Punty.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B22A97782DC39A69003C515F /* PuntyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B22A97902DC39A69003C515F /* Build configuration list for PBXNativeTarget "PuntyTests" */;
+			buildPhases = (
+				B22A97752DC39A69003C515F /* Sources */,
+				B22A97762DC39A69003C515F /* Frameworks */,
+				B22A97772DC39A69003C515F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B22A977B2DC39A69003C515F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B22A977C2DC39A69003C515F /* PuntyTests */,
+			);
+			name = PuntyTests;
+			packageProductDependencies = (
+			);
+			productName = "Punty-v2Tests";
+			productReference = B22A97792DC39A69003C515F /* PuntyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B22A97822DC39A69003C515F /* PuntyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B22A97932DC39A69003C515F /* Build configuration list for PBXNativeTarget "PuntyUITests" */;
+			buildPhases = (
+				B22A977F2DC39A69003C515F /* Sources */,
+				B22A97802DC39A69003C515F /* Frameworks */,
+				B22A97812DC39A69003C515F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B22A97852DC39A69003C515F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B22A97862DC39A69003C515F /* PuntyUITests */,
+			);
+			name = PuntyUITests;
+			packageProductDependencies = (
+			);
+			productName = "Punty-v2UITests";
+			productReference = B22A97832DC39A69003C515F /* PuntyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		B2809C612E4109290012BF81 /* RecordingStatusExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B2809C792E41092C0012BF81 /* Build configuration list for PBXNativeTarget "RecordingStatusExtension" */;
+			buildPhases = (
+				B2809C5E2E4109290012BF81 /* Sources */,
+				B2809C5F2E4109290012BF81 /* Frameworks */,
+				B2809C602E4109290012BF81 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B2809C682E4109290012BF81 /* RecordingStatus */,
+			);
+			name = RecordingStatusExtension;
+			packageProductDependencies = (
+			);
+			productName = RecordingStatusExtension;
+			productReference = B2809C622E4109290012BF81 /* RecordingStatusExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B22A97612DC39A67003C515F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1620;
+				LastUpgradeCheck = 1620;
+				TargetAttributes = {
+					B22A97682DC39A67003C515F = {
+						CreatedOnToolsVersion = 16.2;
+					};
+					B22A97782DC39A69003C515F = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = B22A97682DC39A67003C515F;
+					};
+					B22A97822DC39A69003C515F = {
+						CreatedOnToolsVersion = 16.2;
+						TestTargetID = B22A97682DC39A67003C515F;
+					};
+					B2809C612E4109290012BF81 = {
+						CreatedOnToolsVersion = 16.2;
+					};
+				};
+			};
+			buildConfigurationList = B22A97642DC39A67003C515F /* Build configuration list for PBXProject "Punty" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B22A97602DC39A67003C515F;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				B22A97F72DC3A0DC003C515F /* XCRemoteSwiftPackageReference "SwiftWhisper" */,
+				B22A97FA2DC3A122003C515F /* XCRemoteSwiftPackageReference "AudioKit" */,
+				B22A981F2DC3C514003C515F /* XCRemoteSwiftPackageReference "MarkdownUI" */,
+				B25D993A2E3B7DAE00154865 /* XCRemoteSwiftPackageReference "swift-confidential" */,
+				B25D993D2E3B7DDF00154865 /* XCRemoteSwiftPackageReference "swift-confidential-plugin" */,
+				B2DC62052E54783700244E96 /* XCRemoteSwiftPackageReference "Sticker" */,
+				B2129B6E2E60F44800A85923 /* XCRemoteSwiftPackageReference "SwiftySegmentedPicker" */,
+				B2AA7DD52E6C3FFE00C62736 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				B2A7A3BF2E82C54C0010B566 /* XCRemoteSwiftPackageReference "purchases-ios" */,
+				B2A7A48B2E86F0CE0010B566 /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B22A976A2DC39A67003C515F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B22A97682DC39A67003C515F /* Punty */,
+				B22A97782DC39A69003C515F /* PuntyTests */,
+				B22A97822DC39A69003C515F /* PuntyUITests */,
+				B2809C612E4109290012BF81 /* RecordingStatusExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B22A97672DC39A67003C515F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B22A97772DC39A69003C515F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B22A97812DC39A69003C515F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2809C602E4109290012BF81 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B22A97652DC39A67003C515F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B22A97752DC39A69003C515F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B22A977F2DC39A69003C515F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2809C5E2E4109290012BF81 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B22A977B2DC39A69003C515F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B22A97682DC39A67003C515F /* Punty */;
+			targetProxy = B22A977A2DC39A69003C515F /* PBXContainerItemProxy */;
+		};
+		B22A97852DC39A69003C515F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B22A97682DC39A67003C515F /* Punty */;
+			targetProxy = B22A97842DC39A69003C515F /* PBXContainerItemProxy */;
+		};
+		B25D993F2E3B7E1300154865 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			productRef = B25D993E2E3B7E1300154865 /* Confidential */;
+		};
+		B2809C772E41092C0012BF81 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B2809C612E4109290012BF81 /* RecordingStatusExtension */;
+			targetProxy = B2809C762E41092C0012BF81 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B22A978B2DC39A69003C515F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		B22A978C2DC39A69003C515F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		B22A978E2DC39A69003C515F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Punty/Punty.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Punty/Preview Content\"";
+				DEVELOPMENT_TEAM = 56F4KM55N7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Punty/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "L'app ha bisogno di accedere al microfono per registrare l'audio e trascriverlo.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Punty;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B22A978F2DC39A69003C515F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Punty/Punty.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Punty/Preview Content\"";
+				DEVELOPMENT_TEAM = 56F4KM55N7;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Punty/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "L'app ha bisogno di accedere al microfono per registrare l'audio e trascriverlo.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_NSSupportsLiveActivitiesFrequentUpdates = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Punty;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B22A97912DC39A69003C515F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 56F4KM55N7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Punty-v2Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Punty.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Punty";
+			};
+			name = Debug;
+		};
+		B22A97922DC39A69003C515F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 56F4KM55N7;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Punty-v2Tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Punty.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Punty";
+			};
+			name = Release;
+		};
+		B22A97942DC39A69003C515F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 56F4KM55N7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Punty-v2UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Punty-v2";
+			};
+			name = Debug;
+		};
+		B22A97952DC39A69003C515F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 56F4KM55N7;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.Punty-v2UITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "Punty-v2";
+			};
+			name = Release;
+		};
+		B2809C7A2E41092C0012BF81 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 56F4KM55N7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RecordingStatus/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = RecordingStatus;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Punty.RecordingStatus;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B2809C7B2E41092C0012BF81 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				ASSETCATALOG_COMPILER_WIDGET_BACKGROUND_COLOR_NAME = WidgetBackground;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 56F4KM55N7;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RecordingStatus/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = RecordingStatus;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Punty.RecordingStatus;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B22A97642DC39A67003C515F /* Build configuration list for PBXProject "Punty" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B22A978B2DC39A69003C515F /* Debug */,
+				B22A978C2DC39A69003C515F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B22A978D2DC39A69003C515F /* Build configuration list for PBXNativeTarget "Punty" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B22A978E2DC39A69003C515F /* Debug */,
+				B22A978F2DC39A69003C515F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B22A97902DC39A69003C515F /* Build configuration list for PBXNativeTarget "PuntyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B22A97912DC39A69003C515F /* Debug */,
+				B22A97922DC39A69003C515F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B22A97932DC39A69003C515F /* Build configuration list for PBXNativeTarget "PuntyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B22A97942DC39A69003C515F /* Debug */,
+				B22A97952DC39A69003C515F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B2809C792E41092C0012BF81 /* Build configuration list for PBXNativeTarget "RecordingStatusExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B2809C7A2E41092C0012BF81 /* Debug */,
+				B2809C7B2E41092C0012BF81 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		B2129B6E2E60F44800A85923 /* XCRemoteSwiftPackageReference "SwiftySegmentedPicker" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/KazaiMazai/SwiftySegmentedPicker.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.0.4;
+			};
+		};
+		B22A97F72DC3A0DC003C515F /* XCRemoteSwiftPackageReference "SwiftWhisper" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/exPHAT/SwiftWhisper";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.2.0;
+			};
+		};
+		B22A97FA2DC3A122003C515F /* XCRemoteSwiftPackageReference "AudioKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/AudioKit/AudioKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.6.5;
+			};
+		};
+		B22A981F2DC3C514003C515F /* XCRemoteSwiftPackageReference "MarkdownUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/gonzalezreal/MarkdownUI";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.4.1;
+			};
+		};
+		B25D993A2E3B7DAE00154865 /* XCRemoteSwiftPackageReference "swift-confidential" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/securevale/swift-confidential.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.4.1;
+			};
+		};
+		B25D993D2E3B7DDF00154865 /* XCRemoteSwiftPackageReference "swift-confidential-plugin" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/securevale/swift-confidential-plugin.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 0.4.1;
+			};
+		};
+		B2A7A3BF2E82C54C0010B566 /* XCRemoteSwiftPackageReference "purchases-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/RevenueCat/purchases-ios.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.39.3;
+			};
+		};
+		B2A7A48B2E86F0CE0010B566 /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/simibac/ConfettiSwiftUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.3;
+			};
+		};
+		B2AA7DD52E6C3FFE00C62736 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+		B2DC62052E54783700244E96 /* XCRemoteSwiftPackageReference "Sticker" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/bpisano/Sticker.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.4.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B2129B6F2E60F44800A85923 /* SegmentedPicker */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B2129B6E2E60F44800A85923 /* XCRemoteSwiftPackageReference "SwiftySegmentedPicker" */;
+			productName = SegmentedPicker;
+		};
+		B22A97F82DC3A0DC003C515F /* SwiftWhisper */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B22A97F72DC3A0DC003C515F /* XCRemoteSwiftPackageReference "SwiftWhisper" */;
+			productName = SwiftWhisper;
+		};
+		B22A97FB2DC3A122003C515F /* AudioKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B22A97FA2DC3A122003C515F /* XCRemoteSwiftPackageReference "AudioKit" */;
+			productName = AudioKit;
+		};
+		B22A98202DC3C514003C515F /* MarkdownUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B22A981F2DC3C514003C515F /* XCRemoteSwiftPackageReference "MarkdownUI" */;
+			productName = MarkdownUI;
+		};
+		B25D993B2E3B7DAE00154865 /* ConfidentialKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B25D993A2E3B7DAE00154865 /* XCRemoteSwiftPackageReference "swift-confidential" */;
+			productName = ConfidentialKit;
+		};
+		B25D993E2E3B7E1300154865 /* Confidential */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B25D993D2E3B7DDF00154865 /* XCRemoteSwiftPackageReference "swift-confidential-plugin" */;
+			productName = "plugin:Confidential";
+		};
+		B2A7A3C02E82C54C0010B566 /* RevenueCat */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B2A7A3BF2E82C54C0010B566 /* XCRemoteSwiftPackageReference "purchases-ios" */;
+			productName = RevenueCat;
+		};
+		B2A7A3C22E82C54C0010B566 /* RevenueCatUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B2A7A3BF2E82C54C0010B566 /* XCRemoteSwiftPackageReference "purchases-ios" */;
+			productName = RevenueCatUI;
+		};
+		B2A7A48C2E86F0CE0010B566 /* ConfettiSwiftUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B2A7A48B2E86F0CE0010B566 /* XCRemoteSwiftPackageReference "ConfettiSwiftUI" */;
+			productName = ConfettiSwiftUI;
+		};
+		B2AA7DD62E6C3FFE00C62736 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B2AA7DD52E6C3FFE00C62736 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		B2AA7DD82E6C3FFE00C62736 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B2AA7DD52E6C3FFE00C62736 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		B2DC62062E54783700244E96 /* Sticker */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B2DC62052E54783700244E96 /* XCRemoteSwiftPackageReference "Sticker" */;
+			productName = Sticker;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = B22A97612DC39A67003C515F /* Project object */;
+}

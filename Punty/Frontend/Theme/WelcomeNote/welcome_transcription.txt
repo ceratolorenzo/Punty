@@ -1,0 +1,17 @@
+Benvenuto in Punty! Ti spiego tutto quello che c'è da sapere per iniziare subito a usare l'app senza farti venire il mal di testa.
+
+Allora, partiamo dalle basi: come funziona questa app? In pratica, Punty è come avere un assistente personale che prende appunti per te. Tu registri un audio – che sia una lezione, una riunione di lavoro, o anche solo una tua idea detta a voce – e la nostra intelligenza artificiale trasforma quella registrazione in un testo scritto, bellissimo e già ripulito. Eh già, perché il sistema non si limita a trascrivere parola per parola… riconosce e taglia via i rumori di sottofondo, i "ehm", i colpi di tosse, e anche quei momenti in cui magari divaghi e parli di cose non attinenti. Il risultato? Appunti puliti e strutturati, come se li avessi scritti tu, ma senza aver faticato.
+
+Quindi, cosa puoi fare concretamente? Principalmente tre cose: puoi registrare direttamente dall'app, puoi caricare file audio che hai già sul telefono, tipo le lezioni che hai registrato settimane fa, oppure puoi addirittura fargli riassumere delle slide, dei PDF o dei documenti di testo. Praticamente, alleggerisci il tuo carico di lavoro.
+
+Ora, una delle feature di cui andiamo più fieri è l'Audio Player. Non è un semplice lettore! Mentre ascolti la registrazione, vedi il testo trascritto che si evidenzia in sincrono con la voce. È utilissimo per ripassare. Puoi mettere in pausa, andare avanti e indietro con una timeline, e regolare la velocità: normale, una volta e mezza per quando hai fretta, o addirittura il doppio per una carrellata super-rapida.
+
+E per tenere in ordine tutto questo materiale? Ci pensa il sistema di organizzazione. Puoi creare delle categorie, a cui assegnare colori e nomi diversi, così ritrovi tutto al volo. E se cerchi una parola specifica? La ricerca avanzata setaccerà in tutti i tuoi appunti per trovarla in un nanosecondo. Poi, quando ti serve, puoi esportare il tutto: in PDF per stamparlo, in testo semplice, o persino come file audio.
+
+Ora, veniamo ai piani. Punty è gratis per iniziare, con un limite di 5 ore di audio al mese. Se ti serve di più, abbiamo il piano Standard, che ti dà 30 ore al mese, e il piano Premium, che è praticamente illimitato, con 100 ore. Per tutti i dettagli sui costi, ti basta andare nella sezione Account dell'app.
+
+So che ti starai chiedendo: "Ma la mia privacy?" È la nostra priorità assoluta. La magia della trascrizione avviene *direttamente* sul tuo telefono. I tuoi audio non volano su chissà quali server in giro per il mondo. Questo la rende più veloce e, soprattutto, molto più sicura. I tuoi file sono solo tuoi, punto.
+
+Se hai idee geniali, suggerimenti, o se qualcosa non funziona come dovrebbe, vogliamo saperlo! Punty cresce anche grazie al tuo feedback. Nelle impostazioni dell'app trovi la sezione Supporto: scrivici pure lì, siamo sempre contenti di sentire la nostra community.
+
+Bene, il gioco è fatto! Non ti resta che provare. Tocca quel bellissimo pulsante "Crea Nuovo" nella home e registra i tuoi primi appunti. Lascia fare a Punty, e tu concentrati sull'ascolto. Vedrai che differenza!

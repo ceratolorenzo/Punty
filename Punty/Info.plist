@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>com.punty.transcription</string>
+		<string>com.punty.audioProcessing</string>
+	</array>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLName</key>
+			<string>GoogleSignIn</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>com.googleusercontent.apps.852047757890-msbjncomq16ra3ts4juuq6fb8nrv9o84</string>
+			</array>
+		</dict>
+		<dict/>
+	</array>
+	<key>GIDClientID</key>
+	<string>852047757890-msbjncomq16ra3ts4juuq6fb8nrv9o84.apps.googleusercontent.com</string>
+	<key>NSUserNotificationsUsageDescription</key>
+	<string>Per poterti inviare alcune notifiche utili sui tuoi appunti.</string>
+	<key>UIAppFonts</key>
+	<array>
+		<string>PatrickHand.ttf</string>
+	</array>
+	<key>CFBundleIdentifier</key>
+	<string>com.Punty</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>audio</string>
+		<string>fetch</string>
+		<string>processing</string>
+		<string>remote-notification</string>
+	</array>
+</dict>
+</plist>
